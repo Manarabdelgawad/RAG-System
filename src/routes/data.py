@@ -1,16 +1,16 @@
 import shutil
 from fastapi import APIRouter, UploadFile, File, status, Request
 from fastapi.responses import JSONResponse
-from controllers.data_logic import DataController
-from routes.schema.data import Process_Request
-from models.enums.response_enum import ResponseEnum
-from models.ProjectModel import ProjectModel
-from models.ChunkModel import ChunkModel 
-from routes.schema.embed_request import EmbedRequest, SearchRequest
-from controllers.llm_logic import LLMController
-from models.db_schemas.chunk import DataChunk 
-from controllers.embed_logic import EmbedController
-from routes.schema.embed_request import EmbedRequest
+from src.controllers.data_logic import DataController
+from src.routes.schema.data import Process_Request
+from src.models.enums.response_enum import ResponseEnum
+from src.models.ProjectModel import ProjectModel
+from src.models.ChunkModel import ChunkModel 
+from src.routes.schema.embed_request import EmbedRequest, SearchRequest
+from src.controllers.llm_logic import LLMController
+from src.models.db_schemas.chunk import DataChunk 
+from src.controllers.embed_logic import EmbedController
+from src.routes.schema.embed_request import EmbedRequest
 
 
 data_router = APIRouter()

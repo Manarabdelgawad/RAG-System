@@ -1,10 +1,10 @@
 from fastapi import FastAPI
-from routes.data import data_router
+from src.routes.data import data_router
 from motor.motor_asyncio import AsyncIOMotorClient
 from config import get_settings
-from stores.vectordb.VectordbProvider import VectordbProvider
-from stores.vectordb.VectordbEnum import VectordbEnum
-from utils.metrics import setup_metrics
+from src.stores.vectordb.VectordbProvider import VectordbProvider
+from src.stores.vectordb.VectordbEnum import VectordbEnum
+from src.utils.metrics import setup_metrics
 from fastapi.middleware.cors import CORSMiddleware
 app = FastAPI()
 setup_metrics(app)

@@ -1,7 +1,7 @@
 import os
 import logging
 from groq import AsyncGroq
-from templetes.rag_prompt import SYSTEM_PROMPT, USER_PROMPT_TEMPLATE
+from src.templetes.rag_prompt import SYSTEM_PROMPT, USER_PROMPT_TEMPLATE
 from config import get_settings
 
 logger = logging.getLogger(__name__)

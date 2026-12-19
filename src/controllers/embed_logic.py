@@ -1,5 +1,5 @@
-from models.EmbeddingModel import embed_text,embed_query
-from models.ChunkModel import ChunkModel
+from src.models.EmbeddingModel import embed_text,embed_query
+from src.models.ChunkModel import ChunkModel
 
 class EmbedController:
     def __init__(self, db_client, vectordb_client, collection_name: str = "rag_chunks"):

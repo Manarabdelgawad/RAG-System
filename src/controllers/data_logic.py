@@ -3,7 +3,7 @@ from config import get_settings
 import os
 import uuid
 from pathlib import Path
-from models.enums.response_enum import ResponseEnum
+from src.models.enums.response_enum import ResponseEnum
 from langchain_community.document_loaders import TextLoader, PyPDFLoader, Docx2txtLoader
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 

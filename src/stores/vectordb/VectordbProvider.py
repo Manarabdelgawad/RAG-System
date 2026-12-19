@@ -1,6 +1,6 @@
-from stores.vectordb.VectordbEnum import VectordbEnum
-from stores.vectordb.VectordbInterface import VectordbInterface
-from stores.vectordb.Qdrantdb import Qdrantdb
+from src.stores.vectordb.VectordbEnum import VectordbEnum
+from src.stores.vectordb.VectordbInterface import VectordbInterface
+from src.stores.vectordb.Qdrantdb import Qdrantdb
 
 class VectordbProvider:
     @classmethod

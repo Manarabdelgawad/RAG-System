@@ -1,5 +1,5 @@
-from models.BaseDataModel import BaseDataModel
-from models.db_schemas.chunk import DataChunk
+from src.models.BaseDataModel import BaseDataModel
+from src.models.db_schemas.chunk import DataChunk
 from bson.objectid import ObjectId
 from pymongo import InsertOne
 

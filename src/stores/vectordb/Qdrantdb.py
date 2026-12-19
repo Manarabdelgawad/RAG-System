@@ -1,4 +1,4 @@
-from stores.vectordb.VectordbInterface import VectordbInterface
+from src.stores.vectordb.VectordbInterface import VectordbInterface
 import logging
 import uuid
 from qdrant_client import QdrantClient, models

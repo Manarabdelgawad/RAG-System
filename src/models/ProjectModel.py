@@ -1,5 +1,5 @@
-from models.BaseDataModel import BaseDataModel
-from models.db_schemas.project import Project # <--- Updated import
+from src.models.BaseDataModel import BaseDataModel
+from src.models.db_schemas.project import Project # <--- Updated import
 from bson.objectid import ObjectId
 
 class ProjectModel(BaseDataModel):
