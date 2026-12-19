@@ -13,3 +13,4 @@ groq == 1.7.0
 prometheus-client == 0.27.0
 starlette-exporter == 0.24.0
 fastapi-health == 0.4.0
+pypdf == 7.4.2
