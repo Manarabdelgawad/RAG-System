@@ -1,7 +1,6 @@
 version: '3.8'
 
 services:
-
   mongodb:
     image: mongo
     container_name: mongodb
@@ -22,6 +21,43 @@ services:
       - "6334:6334"
     volumes:
       - qdrant_data:/qdrant/storage
+    networks:
+      - backend
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: api
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    environment:
+      # Override localhost URLs to use Docker service names
+      - MONGO_URL=mongodb://mongodb:27017
+      - VECTORDB_PATH=http://qdrant:6333
+      - HF_HOME=/root/.cache/huggingface
+    volumes:
+      - ./assets/uploads:/app/assets/uploads
+      - hf_cache:/root/.cache/huggingface
+    depends_on:
+      - mongodb
+      - qdrant
+    networks:
+      - backend
+
+  nginx:
+    build:
+      context: ./view
+      dockerfile: Dockerfile
+    container_name: nginx
+    restart: unless-stopped
+    ports:
+      - "5173:80"
+    depends_on:
+      - api
     networks:
       - backend
 
@@ -78,3 +114,4 @@ volumes:
   qdrant_data:
   prometheus_data:
   grafana_data:
+  hf_cache:
